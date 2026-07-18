@@ -3,9 +3,9 @@
 
 ![Tim](https://raw.githubusercontent.com/tspannhw/tspannhw/main/headshots/mlx90640-2020-01-05-20-52-14.gif)
 
-Youtube Channel:  [https://www.youtube.com/@FLiP-Stack](https://www.youtube.com/@FLank-Stack)
+Youtube Channel:  [https://www.youtube.com/@FLaNK-Stack](https://www.youtube.com/@FLaNK-Stack)
 
-See my full details here:   https://github.com/tspannhw/SpeakerProfile
+See my full details here:   [https://github.com/tspannhw/SpeakerProfile](https://github.com/tspannhw/SpeakerProfile)
 
 * https://www.linkedin.com/in/timothyspann/
 * https://twitter.com/paasdev
@@ -23,18 +23,17 @@ See my full details here:   https://github.com/tspannhw/SpeakerProfile
 
 Tim Spann is the Senior Solutions Engineer for Snowflake in the North East covering US Financial companies, formerely Principal Developer Advocate for Milvus @ Zilliz, the ML, IoT and Big Data Zone leader and blogger at DZone and an experienced data engineer with 15 years of experience. He runs multiple New Jersey and New York City meetups as well as other events. He has spoken at over 200 in-person and virtual events including Philly Open Source, ApacheCon, Strata NYC, Oracle Code NYC, IoT Fusion in Philly, meetups in Princeton, NYC, Philly, Berlin and Prague, DataWorks Summits in San Jose, Berlin and Sydney.
 
-Snowflake, Iceberg, AI, GenAI, ML, Python, Kafka, Flink, Pulsar, NiFi, Data Engineering Milvus, Unstructured Data Processing, Open Source Vector Database, towhee, Attu, Milvus CLI, Milvus Backup, Milvus Sizing Tool, feder, GPTCache, Hugging Face, Python, LLM, Pytorch, LangChain, RAG, Ollama.
+Snowflake, Iceberg, AI, GenAI, ML, Python, Kafka, Flink, Pulsar, NiFi, Data Engineering, Unstructured Data Processing.
 
-Upcoming Events:  Conferences, Meetups, ... 
+Upcoming Events:  Conferences, Meetups, Webinars, Training Events, ... 
 
 - 🔭 I’m currently working on talks on Snowflake, AI, Kafka, Iceberg, NiFi, ...
-- 🌱 I’m currently learning Milvus.
-- 👯 I’m looking to collaborate on PINS AI Stack (Polaris + Iceberg + NiFi + Streamlit + Snowflake + Kafka + AI)
-- 💬 Ask me about Snowflake, Unstructured Data Processing, Vector Databases, RAG, Apache NiFi, Apache Flink, Apache Kafka, Apache Pulsar, Apache Iceberg, Cloud Native Data, Unified Data Ingest, Streaming, Messaging, IoT, Java Deep Learning, Edge Devices, Big Data
-- 📫 How to reach me: @PaasDev https://dev.to/tspannhw
+- 👯 I’m looking to collaborate on SNACK AI Stack (Polaris + Iceberg + NiFi + Streamlit + Snowflake + Kafka + AI)
+- 💬 Ask me about Snowflake, Unstructured Data Processing, Apache NiFi, Apache Flink, Apache Kafka, Apache Pulsar, Apache Iceberg, Cloud Native Data, Unified Data Ingest, Streaming, Messaging, IoT, Java Deep Learning, Edge Devices, Big Data
+- 📫 How to reach me: @PaasDev [https://dev.to/tspannhw](https://dev.to/tspannhw)
 - 😄 Pronouns: They call him, "Tim"
 - ⚡ Fun fact: Cats
-- ⚡ Meet Me Online:  https://luma.com/PINSAI?period=past
+- ⚡ Meet Me Online:  [https://luma.com/SNACKAI](https://luma.com/SNACKAI)
 
 - [![Twitter Follow](https://img.shields.io/twitter/follow/paasdev.svg?style=social)](https://twitter.com/paasdev)
 - [![LinkedIn Profile](https://img.shields.io/badge/timothyspann--lightgrey?logo=linkedin&style=social)](https://www.linkedin.com/in/timothyspann)

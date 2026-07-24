@@ -40,14 +40,8 @@ Snowflake, Iceberg, AI, GenAI, ML, Python, Kafka, Flink, Pulsar, NiFi, Data Engi
   * **Details:** Participated as a Senior Solutions Engineer at Snowflake for this one-day gathering focused on the **Model Context Protocol (MCP)** specification and production enterprise infrastructure.  
 * [**Conf42 LLMs 2026**](https://sessionize.com/tspann/)  
   * **Session:** *SQL Automation & Operations*  
-* **Snowflake Connect: AI Data Cloud** (April 7, 2026 — Virtual)  
-* **The Agentic Enterprise: From Strategy to ROI** (April 9, 2026 — Virtual)  
-* **D4BNA \- Virtual US & D4BV \- Virtual APAC** (April 13-17, 2026 — Virtual)  
-* **Snowflake Connect: Building Transformation Pipelines for AI-Ready Data** (April 22, 2026 — Virtual)  
-* **Tysons Corner Hands-On Lab: Automate Data Workflows with Cortex Code and Evolv** (April 29, 2026 — Tysons Corner, VA)  
 * **NYC Snowflake Users Group: Hands-On Demo** (March 24, 2026 — New York City, NY)  
   * **Talk:** *Beyond the Prompt: Future of AI Data Cloud*  
-* **Webinar:** Getting More from SAP Data with Snowflake (February 24, 2026\)
 
 **Late 2025**
 

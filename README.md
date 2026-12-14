@@ -6,6 +6,9 @@
 <img width="1120" height="1400" alt="Timothy Spann" src="https://github.com/user-attachments/assets/6615b18a-803b-4a44-a672-5b211d8249fd" />
 
 
+https://directory.snowflake.com/profile/c9e9f7b7-a9ea-4642-9e5a-17a9ddfaa1a5
+
+
 Youtube Channel:  [https://www.youtube.com/@FLaNK-Stack](https://www.youtube.com/@FLaNK-Stack)
 
 See my full details here:   [https://github.com/tspannhw/SpeakerProfile](https://github.com/tspannhw/SpeakerProfile)
